@@ -4,6 +4,13 @@
     "artist": "Deftones",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273a81aba1785543095f3c56913",
     "url": "https://open.spotify.com/track/2463q6UN8BIDfeVI379qFz",
+    "played_at": "2026-12-20T21:22:36.814Z"
+  },
+  {
+    "name": "milk of the madonna",
+    "artist": "Deftones",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273a81aba1785543095f3c56913",
+    "url": "https://open.spotify.com/track/2463q6UN8BIDfeVI379qFz",
     "played_at": "2026-12-20T00:08:45.135Z"
   },
   {
@@ -26,12 +33,5 @@
     "album_art": "https://i.scdn.co/image/ab67616d0000b273879ea977ebf34065a0360165",
     "url": "https://open.spotify.com/track/2WWmiGzeBmv0qDh177rDVr",
     "played_at": "2026-12-19T23:52:56.333Z"
-  },
-  {
-    "name": "Numb",
-    "artist": "Sleep Theory",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2735190e54cbde28bf9ef3eceec",
-    "url": "https://open.spotify.com/track/3huUzljK6ZcZ22XUvubeC0",
-    "played_at": "2026-12-19T23:49:52.767Z"
   }
 ]
