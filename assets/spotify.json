@@ -1,5 +1,19 @@
 [
   {
+    "name": "Never Let Her Go",
+    "artist": "Project Vela",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273ebe175b2a9c6437322104b0f",
+    "url": "https://open.spotify.com/track/5uEODiAkVxh9SXnnbRlEe7",
+    "played_at": "2026-12-24T07:13:41.428Z"
+  },
+  {
+    "name": "Let Me Leave",
+    "artist": "Currents",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273111a4efc860777cce697098b",
+    "url": "https://open.spotify.com/track/4xDcGgOzoQq5Jrfa2gkY03",
+    "played_at": "2026-12-24T07:13:29.113Z"
+  },
+  {
     "name": "We Were Young",
     "artist": "Sunday Night Low",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273652b9ce8655ae9c01602f9b2",
@@ -19,19 +33,5 @@
     "album_art": "https://i.scdn.co/image/ab67616d0000b273e637e79dc0a63c3202709869",
     "url": "https://open.spotify.com/track/6N4kshzFC7M6yxjFZROmOd",
     "played_at": "2026-12-24T06:48:28.893Z"
-  },
-  {
-    "name": "Aqua Regia",
-    "artist": "Sleep Token",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2730b73608b678f169d3c8f35f0",
-    "url": "https://open.spotify.com/track/5ub6Cb5yKmgGGwjvqZM1gI",
-    "played_at": "2026-12-24T06:44:27.296Z"
-  },
-  {
-    "name": "Becoming Closer to Closure",
-    "artist": "Of Machines",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b273ef97936d6cf033389839573a",
-    "url": "https://open.spotify.com/track/4GLxk8T3Juf4Tt08iuPq5h",
-    "played_at": "2026-12-24T06:40:30.851Z"
   }
 ]
