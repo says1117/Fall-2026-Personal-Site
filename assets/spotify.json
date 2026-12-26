@@ -1,5 +1,12 @@
 [
   {
+    "name": "Waiting Room",
+    "artist": "Phoebe Bridgers",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b2734869178d6ce3c0d488083f9d",
+    "url": "https://open.spotify.com/track/04mAOoQNsXmDJlyupJwmkO",
+    "played_at": "2026-12-26T02:11:41.794Z"
+  },
+  {
     "name": "LUCK\u00a5",
     "artist": "PureSnow",
     "album_art": "https://i.scdn.co/image/ab67616d0000b27384f4a88c0bc15518cbd66687",
@@ -26,12 +33,5 @@
     "album_art": "https://i.scdn.co/image/ab67616d0000b273393a891fb58fefc970be60b8",
     "url": "https://open.spotify.com/track/2rLjCosKKoZl1Kxtbof9eK",
     "played_at": "2026-12-25T08:03:26.956Z"
-  },
-  {
-    "name": "D\u00a3AR D!ARY",
-    "artist": "PureSnow",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b27384f4a88c0bc15518cbd66687",
-    "url": "https://open.spotify.com/track/64DZzDAXmZ29Se7JFJ3iar",
-    "played_at": "2026-12-25T08:01:00.182Z"
   }
 ]
