@@ -1,5 +1,12 @@
 [
   {
+    "name": "Silencer",
+    "artist": "Sematary, Ghost Mountain",
+    "album_art": "https://i.scdn.co/image/ab67616d0000b273a628d9485bccd45e55407a48",
+    "url": "https://open.spotify.com/track/34t2HJOv4CeAfOfvrUeLki",
+    "played_at": "2027-01-01T23:34:59.544Z"
+  },
+  {
     "name": "TOY BARN",
     "artist": "Sematary",
     "album_art": "https://i.scdn.co/image/ab67616d0000b273982cdf80b7f82afa1a630719",
@@ -26,12 +33,5 @@
     "album_art": "https://i.scdn.co/image/ab67616d0000b2739a9197177b9b51618bdfdb10",
     "url": "https://open.spotify.com/track/3HijtUnWDjWZLkUj590oWM",
     "played_at": "2027-01-01T23:25:59.908Z"
-  },
-  {
-    "name": "Revenant",
-    "artist": "Buckshot",
-    "album_art": "https://i.scdn.co/image/ab67616d0000b2739a9197177b9b51618bdfdb10",
-    "url": "https://open.spotify.com/track/79COnJ2CnwH7gKPFG0WKFC",
-    "played_at": "2027-01-01T23:22:42.156Z"
   }
 ]
